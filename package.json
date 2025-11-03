@@ -1,0 +1,16 @@
+{
+  "name": "playwright-js-template",
+  "version": "1.0.0",
+  "description": "A scalable Playwright E2E testing boilerplate using JavaScript (ESM)",
+  "type": "module",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:smoke": "npx playwright test tests/smoke",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.2"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "baseUrl": "https://staging.myapp.com",
+  "apiUrl": "https://staging.api.myapp.com"
+}
